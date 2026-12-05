@@ -27,7 +27,7 @@ Date        Asset           Value(Net)  WoW Δ     %        Δ Z    Unwind?  Con
 표기: Unwind?는 WoW Δ의 하방 Z-score 기준(≤-1.5 ✔, ≤-1.0 부분 ✔).
 
 ③ 종합 Alert
-- CTA 프록시 트리거: 재차 발생 (기준일: 2026-12-05)
+- CTA 프록시 트리거: 재차 발생 (기준일: 2026-12-06)
 - 국면 판단: slow deleveraging / exposure reduction
 - 실행 포인트: 변동성/추세 훼손 신호(프록시)가 누적되는지 3~5일 창으로 재확인
 - 데이터 메모: S&P 500 (ES): CFTC COT Financial Futures (official zip) 사용 / USD Index (DX): CFTC COT Financial Futures (official zip) 사용
@@ -38,8 +38,8 @@ Date        Asset           Value(Net)  WoW Δ     %        Δ Z    Unwind?  Con
 기준일         Index               Value     D1      D3      Confirm
 ----------  ------------------  --------  ------  ------  -------
 2026-12-03  S&P 500             7405.98   +0.06%  +0.83%  확인     
-2026-12-03  Nasdaq 100          27610.99  +0.89%  +2.02%  확인     
-2026-12-03  Dow                 51156.87  -0.20%  +0.66%  확인     
+2026-12-04  Nasdaq 100          26895.39  -2.59%  -2.28%  확인     
+2026-12-04  Dow                 50760.79  -0.77%  -0.34%  확인     
 2026-12-04  Russell 2000        275.80    -0.33%  +0.10%  프록시    
 2026-12-04  STOXX 600 (proxy:…  86.25     -0.21%  +0.71%  프록시    
 2026-12-04  Nikkei 225          59944.73  -2.70%  -0.68%  확인     
